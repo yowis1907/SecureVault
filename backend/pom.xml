@@ -17,7 +17,7 @@
 		<java.version>25</java.version>
 		<spotless.version>3.11.0</spotless.version>
 		<bouncycastle.version>1.87</bouncycastle.version>
-		<bucket4j.version>8.22.0</bucket4j.version>
+		<bucket4j.version>8.23.0</bucket4j.version>
 		<java-otp.version>1.0.0</java-otp.version>
 	</properties>
 	<dependencies>
